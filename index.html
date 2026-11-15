@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Киноклуб</title>
+  <meta name="theme-color" content="#E2D5BB">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Киноклуб">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="icon" href="img/icon-192.png">
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+  <header class="top">
+    <h1>Субботний киноклуб</h1>
+    <div class="meta"><span id="status" class="status"></span><button class="whoBtn" id="whoBtn"></button></div>
+  </header>
+
+  <main>
+    <section><div id="board" class="board"></div></section>
+
+    <section id="pendingSec" class="panel" hidden>
+      <h2>Ждут вашей оценки</h2>
+      <div id="pending"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Предложить фильм</h2>
+      <div class="row">
+        <label class="grow">Название фильма
+          <input id="title" type="text" placeholder="Например, «Амели»" maxlength="80">
+        </label>
+        <label>Дата
+          <input id="date" type="date">
+        </label>
+      </div>
+      <button class="primary" id="saveBtn">Добавить фильм</button>
+    </section>
+
+    <section>
+      <h2>История просмотров</h2>
+      <div id="history" class="history"></div>
+    </section>
+  </main>
+
+  <div id="who" class="overlay" hidden>
+    <div class="sheet"><h2>Кто вы?</h2><p class="hint">Выбор запомнится на этом телефоне.</p><div id="whoList" class="whoList"></div></div>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="js/config.js?v=6"></script>
+  <script src="js/mascots.js?v=6"></script>
+  <script src="js/app.js?v=6"></script>
+</body>
+</html>
